@@ -75,6 +75,8 @@ import { waveLineNoiseParamsSlice } from '../../features/WaveLineNoiseParamsSlic
 import { marchingSquaresNoiseParamsSlice } from '../../features/MarchingSquaresNoiseParamsSlice.js'
 import { isoLineNoiseParamsSlice } from '../../features/IsoLineNoiseParamsSlice.js'
 import { rotating3DNoiseParamsSlice } from '../../features/Rotating3DNoiseParamsSlice.js'
+import { fbmNoiseParamsSlice } from '../../features/FbmNoiseParamsSlice.js'
+import { paletteWaveNoiseParamsSlice } from '../../features/PaletteWaveNoiseParamsSlice.js'
 
 const INIT = { type: '@@noiseEditor/init' }
 
@@ -161,6 +163,8 @@ export const NOISE_SLICES = {
   "marchingSquaresNoiseProps": marchingSquaresNoiseParamsSlice.reducer,
   "isoLineNoiseProps": isoLineNoiseParamsSlice.reducer,
   "rotating3DNoiseProps": rotating3DNoiseParamsSlice.reducer,
+  "fbmNoiseProps": fbmNoiseParamsSlice.reducer,
+  "paletteWaveNoiseProps": paletteWaveNoiseParamsSlice.reducer,
 }
 
 export function getNoiseDefaults(noiseName) {

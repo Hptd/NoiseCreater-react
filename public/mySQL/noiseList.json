@@ -19,6 +19,8 @@
    },
    { "id": 7, "imgSrc": "../images/sampleNoise_B.webp", "title": "sample Noise_B", "routeHref": "noiseDetail/sampleNoiseAB", "FragmentShaderPath": "../glsl/SampleNoiseBFragment.js"
    },
+   { "id": 85, "imgSrc": "../images/fbmNoise.webp", "title": "FBM 噪波", "routeHref": "noiseDetail/fbmNoise", "FragmentShaderPath": "../glsl/FbmNoiseFragment.js"
+   },
    { "id": 76, "imgSrc": "../images/galacticCloudNoise.webp", "title": "银河云团", "routeHref": "noiseDetail/galacticCloudNoise", "FragmentShaderPath": "../glsl/GalacticCloudNoiseFragment.js"
    },
    { "id": 8, "imgSrc": "../images/voronoiWaterNoise.webp", "title": "voronoi Water Noise", "routeHref": "noiseDetail/voronoiWaterNoise", "FragmentShaderPath": "../glsl/VoronoiWaterNoiseFragment.js"
@@ -141,7 +143,9 @@
    },
    { "id": 40, "imgSrc": "../images/fireNoise_B.webp", "title": "fire Noise_B", "routeHref": "noiseDetail/fireNoiseB", "FragmentShaderPath": "../glsl/FireNoiseBFragment.js"
    },
-   { "id": 41, "imgSrc": "../images/fireNoise_C.webp", "title": "fire Noise_C", "routeHref": "noiseDetail/fireNoiseC", "FragmentShaderPath": "../glsl/FireNoiseCFragment.js"
+   { "id": 86, "imgSrc": "../images/paletteWaveNoise.webp", "title": "fire Noise_C", "routeHref": "noiseDetail/paletteWaveNoise", "FragmentShaderPath": "../glsl/PaletteWaveNoiseFragment.js"
+   },
+   { "id": 41, "imgSrc": "../images/fireNoise_C.webp", "title": "fire Noise_D", "routeHref": "noiseDetail/fireNoiseC", "FragmentShaderPath": "../glsl/FireNoiseCFragment.js"
    },
    { "id": 49, "imgSrc": "../images/fireSmokeNoise.webp", "title": "fire Smoke Noise", "routeHref": "noiseDetail/fireSmokeNoise", "FragmentShaderPath": "../glsl/FireSmokeNoiseFragment.js"
    },

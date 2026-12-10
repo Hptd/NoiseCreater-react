@@ -75,6 +75,8 @@ import { waveLineNoiseParamsSlice } from "../features/WaveLineNoiseParamsSlice"
 import { marchingSquaresNoiseParamsSlice } from "../features/MarchingSquaresNoiseParamsSlice"
 import { isoLineNoiseParamsSlice } from "../features/IsoLineNoiseParamsSlice"
 import { rotating3DNoiseParamsSlice } from "../features/Rotating3DNoiseParamsSlice"
+import { fbmNoiseParamsSlice } from "../features/FbmNoiseParamsSlice"
+import { paletteWaveNoiseParamsSlice } from "../features/PaletteWaveNoiseParamsSlice"
 
 export const store = configureStore({
   reducer: {
@@ -154,5 +156,7 @@ export const store = configureStore({
     marchingSquaresNoiseProps: marchingSquaresNoiseParamsSlice.reducer,
     isoLineNoiseProps: isoLineNoiseParamsSlice.reducer,
     rotating3DNoiseProps: rotating3DNoiseParamsSlice.reducer,
+    fbmNoiseProps: fbmNoiseParamsSlice.reducer,
+    paletteWaveNoiseProps: paletteWaveNoiseParamsSlice.reducer,
   }
 })

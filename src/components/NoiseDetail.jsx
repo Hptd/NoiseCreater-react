@@ -86,6 +86,8 @@ import WaveLineNoise from './noiseSpecialPropsComponents/WaveLineNoise.jsx'
 import MarchingSquaresNoise from './noiseSpecialPropsComponents/MarchingSquaresNoise.jsx'
 import IsoLineNoise from './noiseSpecialPropsComponents/IsoLineNoise.jsx'
 import Rotating3DNoise from './noiseSpecialPropsComponents/Rotating3DNoise.jsx'
+import FbmNoise from './noiseSpecialPropsComponents/FbmNoise.jsx'
+import PaletteWaveNoise from './noiseSpecialPropsComponents/PaletteWaveNoise.jsx'
 
 
 export function SpecialComponentChoose({ noiseName }) {
@@ -240,6 +242,10 @@ export function SpecialComponentChoose({ noiseName }) {
       return <IsoLineNoise />
     case "rotating3DNoise":
       return <Rotating3DNoise />
+    case "fbmNoise":
+      return <FbmNoise />
+    case "paletteWaveNoise":
+      return <PaletteWaveNoise />
     default:
       return (<div className="params-container">此Noise无特性参数</div>)
   }

@@ -34,3 +34,4 @@ CLAUDE.md
 AGENTS.md
 
 main-files
+.security/scan-config.json

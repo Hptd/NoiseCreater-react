@@ -856,6 +856,27 @@ export function FrameUniforms(material, noiseSpecialProps, noiseName, hexToRgb) 
       material.current.uniforms.octaves.value = noiseSpecialProps.noiseOctaves
       break;
 
+    case "fbmNoise":
+      material.current.uniforms.fbmFreq.value = noiseSpecialProps.noiseFbmFreq
+      material.current.uniforms.octaves.value = noiseSpecialProps.noiseOctaves
+      material.current.uniforms.lacunarity.value = noiseSpecialProps.noiseLacunarity
+      material.current.uniforms.gain.value = noiseSpecialProps.noiseGain
+      material.current.uniforms.warp.value = noiseSpecialProps.noiseWarp
+      break;
+
+    case "paletteWaveNoise":
+      material.current.uniforms.speed.value = noiseSpecialProps.noiseSpeed
+      material.current.uniforms.freq.value = noiseSpecialProps.noiseFreq
+      material.current.uniforms.octaves.value = noiseSpecialProps.noiseOctaves
+      material.current.uniforms.edge.value = noiseSpecialProps.noiseEdge
+      material.current.uniforms.color1.value = hexToRgb(noiseSpecialProps.noiseColor1)
+      material.current.uniforms.color2.value = hexToRgb(noiseSpecialProps.noiseColor2)
+      material.current.uniforms.color3.value = hexToRgb(noiseSpecialProps.noiseColor3)
+      material.current.uniforms.color4.value = hexToRgb(noiseSpecialProps.noiseColor4)
+      material.current.uniforms.bgColor.value = hexToRgb(noiseSpecialProps.noiseBgColor)
+      material.current.uniforms.colorRem.value = noiseSpecialProps.noiseRemoveCol
+      break;
+
     default:
       break;
   }

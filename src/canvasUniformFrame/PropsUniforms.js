@@ -1005,6 +1005,31 @@ export function PropsUniforms(noiseName, noiseSpecialProps, hexToRgb) {
       }
       break;
 
+    case "fbmNoise":
+      noiseUniforms = {
+        fbmFreq: { value: noiseSpecialProps.noiseFbmFreq },
+        octaves: { value: noiseSpecialProps.noiseOctaves },
+        lacunarity: { value: noiseSpecialProps.noiseLacunarity },
+        gain: { value: noiseSpecialProps.noiseGain },
+        warp: { value: noiseSpecialProps.noiseWarp }
+      }
+      break;
+
+    case "paletteWaveNoise":
+      noiseUniforms = {
+        speed: { value: noiseSpecialProps.noiseSpeed },
+        freq: { value: noiseSpecialProps.noiseFreq },
+        octaves: { value: noiseSpecialProps.noiseOctaves },
+        edge: { value: noiseSpecialProps.noiseEdge },
+        color1: { value: hexToRgb(noiseSpecialProps.noiseColor1) },
+        color2: { value: hexToRgb(noiseSpecialProps.noiseColor2) },
+        color3: { value: hexToRgb(noiseSpecialProps.noiseColor3) },
+        color4: { value: hexToRgb(noiseSpecialProps.noiseColor4) },
+        bgColor: { value: hexToRgb(noiseSpecialProps.noiseBgColor) },
+        colorRem: { value: noiseSpecialProps.noiseRemoveCol }
+      }
+      break;
+
     default:
       break;
   }
