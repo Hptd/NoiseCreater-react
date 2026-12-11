@@ -1030,6 +1030,25 @@ export function PropsUniforms(noiseName, noiseSpecialProps, hexToRgb) {
       }
       break;
 
+    case "splatNoise":
+      noiseUniforms = {
+        scale: { value: noiseSpecialProps.noiseScale },
+        size: { value: noiseSpecialProps.noiseSize },
+        prob: { value: noiseSpecialProps.noiseProb },
+        spike: { value: noiseSpecialProps.noiseSpike },
+        bleed: { value: noiseSpecialProps.noiseBleed },
+        seed: { value: noiseSpecialProps.noiseSeed },
+        starCount: { value: noiseSpecialProps.noiseStarCount },
+        starSize: { value: noiseSpecialProps.noiseStarSize },
+        color1: { value: hexToRgb(noiseSpecialProps.noiseColor1) },
+        color2: { value: hexToRgb(noiseSpecialProps.noiseColor2) },
+        color3: { value: hexToRgb(noiseSpecialProps.noiseColor3) },
+        color4: { value: hexToRgb(noiseSpecialProps.noiseColor4) },
+        bgColor: { value: hexToRgb(noiseSpecialProps.noiseBgColor) },
+        colorRem: { value: noiseSpecialProps.noiseRemoveCol }
+      }
+      break;
+
     default:
       break;
   }

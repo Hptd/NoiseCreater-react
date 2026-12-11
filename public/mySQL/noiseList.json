@@ -81,6 +81,8 @@
    },
    { "id": 27, "imgSrc": "../images/squaresNoise.webp", "title": "squares Noise", "routeHref": "noiseDetail/squaresNoise", "FragmentShaderPath": "../glsl/SquaresNoiseFragment.js"
    },
+   { "id": 87, "imgSrc": "../images/splatNoise.webp", "title": "星星", "routeHref": "noiseDetail/splatNoise", "FragmentShaderPath": "../glsl/SplatNoiseFragment.js"
+   },
    { "id": 28, "imgSrc": "../images/circleNoise_A.webp", "title": "circle Noise_A", "routeHref": "noiseDetail/circleNoiseA", "FragmentShaderPath": "../glsl/CircleNoiseAFragment.js"
    },
    { "id": 29, "imgSrc": "../images/circleNoise_B.webp", "title": "circle Noise_B", "routeHref": "noiseDetail/circleNoiseB", "FragmentShaderPath": "../glsl/CircleNoiseBFragment.js"

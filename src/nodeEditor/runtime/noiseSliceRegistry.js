@@ -77,6 +77,7 @@ import { isoLineNoiseParamsSlice } from '../../features/IsoLineNoiseParamsSlice.
 import { rotating3DNoiseParamsSlice } from '../../features/Rotating3DNoiseParamsSlice.js'
 import { fbmNoiseParamsSlice } from '../../features/FbmNoiseParamsSlice.js'
 import { paletteWaveNoiseParamsSlice } from '../../features/PaletteWaveNoiseParamsSlice.js'
+import { splatNoiseParamsSlice } from '../../features/SplatNoiseParamsSlice.js'
 
 const INIT = { type: '@@noiseEditor/init' }
 
@@ -165,6 +166,7 @@ export const NOISE_SLICES = {
   "rotating3DNoiseProps": rotating3DNoiseParamsSlice.reducer,
   "fbmNoiseProps": fbmNoiseParamsSlice.reducer,
   "paletteWaveNoiseProps": paletteWaveNoiseParamsSlice.reducer,
+  "splatNoiseProps": splatNoiseParamsSlice.reducer,
 }
 
 export function getNoiseDefaults(noiseName) {

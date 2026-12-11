@@ -877,6 +877,23 @@ export function FrameUniforms(material, noiseSpecialProps, noiseName, hexToRgb) 
       material.current.uniforms.colorRem.value = noiseSpecialProps.noiseRemoveCol
       break;
 
+    case "splatNoise":
+      material.current.uniforms.scale.value = noiseSpecialProps.noiseScale
+      material.current.uniforms.size.value = noiseSpecialProps.noiseSize
+      material.current.uniforms.prob.value = noiseSpecialProps.noiseProb
+      material.current.uniforms.spike.value = noiseSpecialProps.noiseSpike
+      material.current.uniforms.bleed.value = noiseSpecialProps.noiseBleed
+      material.current.uniforms.seed.value = noiseSpecialProps.noiseSeed
+      material.current.uniforms.starCount.value = noiseSpecialProps.noiseStarCount
+      material.current.uniforms.starSize.value = noiseSpecialProps.noiseStarSize
+      material.current.uniforms.color1.value = hexToRgb(noiseSpecialProps.noiseColor1)
+      material.current.uniforms.color2.value = hexToRgb(noiseSpecialProps.noiseColor2)
+      material.current.uniforms.color3.value = hexToRgb(noiseSpecialProps.noiseColor3)
+      material.current.uniforms.color4.value = hexToRgb(noiseSpecialProps.noiseColor4)
+      material.current.uniforms.bgColor.value = hexToRgb(noiseSpecialProps.noiseBgColor)
+      material.current.uniforms.colorRem.value = noiseSpecialProps.noiseRemoveCol
+      break;
+
     default:
       break;
   }
