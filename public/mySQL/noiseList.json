@@ -35,6 +35,8 @@
    },
    { "id": 57, "imgSrc": "../images/causticChromaNoise.webp", "title": "色差焦散", "routeHref": "noiseDetail/causticChromaNoise", "FragmentShaderPath": "../glsl/CausticChromaNoiseFragment.js"
    },
+   { "id": 88, "imgSrc": "../images/crackNoise.webp", "title": "冰裂纹", "routeHref": "noiseDetail/crackNoise", "FragmentShaderPath": "../glsl/CrackNoiseFragment.js"
+   },
    { "id": 13, "imgSrc": "../images/rainWaterNoise.webp", "title": "rain Water Noise", "routeHref": "noiseDetail/rainWaterNoise", "FragmentShaderPath": "../glsl/RainWaterNoiseFragment.js"
    },
    { "id": 14, "imgSrc": "../images/smokeNoise.webp", "title": "smoke Noise", "routeHref": "noiseDetail/smokeNoise", "FragmentShaderPath": "../glsl/SmokeNoiseFragment.js"

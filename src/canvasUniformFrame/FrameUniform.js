@@ -894,6 +894,20 @@ export function FrameUniforms(material, noiseSpecialProps, noiseName, hexToRgb) 
       material.current.uniforms.colorRem.value = noiseSpecialProps.noiseRemoveCol
       break;
 
+    case "crackNoise":
+      material.current.uniforms.scale.value = noiseSpecialProps.noiseScale
+      material.current.uniforms.fineScale.value = noiseSpecialProps.noiseFineScale
+      material.current.uniforms.warp.value = noiseSpecialProps.noiseWarp
+      material.current.uniforms.width.value = noiseSpecialProps.noiseWidth
+      material.current.uniforms.fineWidth.value = noiseSpecialProps.noiseFineWidth
+      material.current.uniforms.fineAmount.value = noiseSpecialProps.noiseFineAmount
+      material.current.uniforms.strength.value = noiseSpecialProps.noiseStrength
+      material.current.uniforms.bleed.value = noiseSpecialProps.noiseBleed
+      material.current.uniforms.crackColor.value = hexToRgb(noiseSpecialProps.noiseCrackColor)
+      material.current.uniforms.bgColor.value = hexToRgb(noiseSpecialProps.noiseBgColor)
+      material.current.uniforms.colorRem.value = noiseSpecialProps.noiseRemoveCol
+      break;
+
     default:
       break;
   }

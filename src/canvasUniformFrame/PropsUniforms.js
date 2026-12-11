@@ -1049,6 +1049,22 @@ export function PropsUniforms(noiseName, noiseSpecialProps, hexToRgb) {
       }
       break;
 
+    case "crackNoise":
+      noiseUniforms = {
+        scale: { value: noiseSpecialProps.noiseScale },
+        fineScale: { value: noiseSpecialProps.noiseFineScale },
+        warp: { value: noiseSpecialProps.noiseWarp },
+        width: { value: noiseSpecialProps.noiseWidth },
+        fineWidth: { value: noiseSpecialProps.noiseFineWidth },
+        fineAmount: { value: noiseSpecialProps.noiseFineAmount },
+        strength: { value: noiseSpecialProps.noiseStrength },
+        bleed: { value: noiseSpecialProps.noiseBleed },
+        crackColor: { value: hexToRgb(noiseSpecialProps.noiseCrackColor) },
+        bgColor: { value: hexToRgb(noiseSpecialProps.noiseBgColor) },
+        colorRem: { value: noiseSpecialProps.noiseRemoveCol }
+      }
+      break;
+
     default:
       break;
   }
