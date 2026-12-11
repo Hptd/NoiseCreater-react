@@ -79,6 +79,7 @@ import { fbmNoiseParamsSlice } from '../../features/FbmNoiseParamsSlice.js'
 import { paletteWaveNoiseParamsSlice } from '../../features/PaletteWaveNoiseParamsSlice.js'
 import { splatNoiseParamsSlice } from '../../features/SplatNoiseParamsSlice.js'
 import { crackNoiseParamsSlice } from '../../features/CrackNoiseParamsSlice.js'
+import { dissolveNoiseParamsSlice } from '../../features/DissolveNoiseParamsSlice.js'
 
 const INIT = { type: '@@noiseEditor/init' }
 
@@ -169,6 +170,7 @@ export const NOISE_SLICES = {
   "paletteWaveNoiseProps": paletteWaveNoiseParamsSlice.reducer,
   "splatNoiseProps": splatNoiseParamsSlice.reducer,
   "crackNoiseProps": crackNoiseParamsSlice.reducer,
+  "dissolveNoiseProps": dissolveNoiseParamsSlice.reducer,
 }
 
 export function getNoiseDefaults(noiseName) {

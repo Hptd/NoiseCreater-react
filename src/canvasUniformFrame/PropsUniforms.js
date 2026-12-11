@@ -1065,6 +1065,14 @@ export function PropsUniforms(noiseName, noiseSpecialProps, hexToRgb) {
       }
       break;
 
+    case "dissolveNoise":
+      noiseUniforms = {
+        contrast: { value: noiseSpecialProps.noiseContrast },
+        octaves: { value: noiseSpecialProps.noiseOctaves },
+        seed: { value: noiseSpecialProps.noiseSeed }
+      }
+      break;
+
     default:
       break;
   }

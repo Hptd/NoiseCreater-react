@@ -90,6 +90,7 @@ import FbmNoise from './noiseSpecialPropsComponents/FbmNoise.jsx'
 import PaletteWaveNoise from './noiseSpecialPropsComponents/PaletteWaveNoise.jsx'
 import SplatNoise from './noiseSpecialPropsComponents/SplatNoise.jsx'
 import CrackNoise from './noiseSpecialPropsComponents/CrackNoise.jsx'
+import DissolveNoise from './noiseSpecialPropsComponents/DissolveNoise.jsx'
 
 
 export function SpecialComponentChoose({ noiseName }) {
@@ -252,6 +253,8 @@ export function SpecialComponentChoose({ noiseName }) {
       return <SplatNoise />
     case "crackNoise":
       return <CrackNoise />
+    case "dissolveNoise":
+      return <DissolveNoise />
     default:
       return (<div className="params-container">此Noise无特性参数</div>)
   }

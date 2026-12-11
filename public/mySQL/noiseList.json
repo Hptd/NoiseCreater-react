@@ -15,6 +15,8 @@
    },
    { "id": 5, "imgSrc": "../images/cloudNoise.webp", "title": "Cloud Noise", "routeHref": "noiseDetail/cloudNoise", "FragmentShaderPath": "../glsl/CloudNoiseFragment.js"
    },
+   { "id": 89, "imgSrc": "../images/dissolveNoise.webp", "title": "溶解噪波", "routeHref": "noiseDetail/dissolveNoise", "FragmentShaderPath": "../glsl/DissolveNoiseFragment.js"
+   },
    { "id": 6, "imgSrc": "../images/sampleNoise_A.webp", "title": "sample Noise_A", "routeHref": "noiseDetail/sampleNoiseAB", "FragmentShaderPath": "../glsl/SampleNoiseAFragment.js"
    },
    { "id": 7, "imgSrc": "../images/sampleNoise_B.webp", "title": "sample Noise_B", "routeHref": "noiseDetail/sampleNoiseAB", "FragmentShaderPath": "../glsl/SampleNoiseBFragment.js"

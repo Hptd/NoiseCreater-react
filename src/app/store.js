@@ -79,6 +79,7 @@ import { fbmNoiseParamsSlice } from "../features/FbmNoiseParamsSlice"
 import { paletteWaveNoiseParamsSlice } from "../features/PaletteWaveNoiseParamsSlice"
 import { splatNoiseParamsSlice } from "../features/SplatNoiseParamsSlice"
 import { crackNoiseParamsSlice } from "../features/CrackNoiseParamsSlice"
+import { dissolveNoiseParamsSlice } from "../features/DissolveNoiseParamsSlice"
 
 export const store = configureStore({
   reducer: {
@@ -162,5 +163,6 @@ export const store = configureStore({
     paletteWaveNoiseProps: paletteWaveNoiseParamsSlice.reducer,
     splatNoiseProps: splatNoiseParamsSlice.reducer,
     crackNoiseProps: crackNoiseParamsSlice.reducer,
+    dissolveNoiseProps: dissolveNoiseParamsSlice.reducer,
   }
 })

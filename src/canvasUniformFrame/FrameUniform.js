@@ -908,6 +908,12 @@ export function FrameUniforms(material, noiseSpecialProps, noiseName, hexToRgb) 
       material.current.uniforms.colorRem.value = noiseSpecialProps.noiseRemoveCol
       break;
 
+    case "dissolveNoise":
+      material.current.uniforms.contrast.value = noiseSpecialProps.noiseContrast
+      material.current.uniforms.octaves.value = noiseSpecialProps.noiseOctaves
+      material.current.uniforms.seed.value = noiseSpecialProps.noiseSeed
+      break;
+
     default:
       break;
   }
